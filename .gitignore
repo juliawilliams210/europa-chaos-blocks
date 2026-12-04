@@ -8,10 +8,13 @@
 data/raw/chaos_borders/
 /data/plates_cropped/
 /data/all_cropped/
+/data/all_cropped_0.05_pad/
 /data/all_cropped_masked/
 /data/all/
 /data/plates/
 /data/plates_cropped_masked/
+/data/plates_cropped_0.05_pad/
+
 
 # results files
 /results/runs/
